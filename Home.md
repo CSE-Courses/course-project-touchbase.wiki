@@ -18,3 +18,5 @@ Separated core framework with additional functionality from plugins
 Google docs
 
 Google calendar
+
+Trello
