@@ -8,7 +8,8 @@ Full stack TypeScript
 ### Frontend:
 Displays the different objects in various user-friendly ways
 ### Backend:
-Feathers.JS (for Rest APIs)
+Feathers.JS (for REST APIs)
+
 Stores and managed the objects
 ### Server Backend:
 Syncs data between clients
