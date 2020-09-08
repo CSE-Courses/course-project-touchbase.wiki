@@ -16,4 +16,5 @@ Separated core framework with additional functionality from plugins
 
 # Integrations:
 Google docs
+
 Google calendar
