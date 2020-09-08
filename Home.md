@@ -9,6 +9,8 @@ Full stack TypeScript
 Displays the different objects in various user-friendly ways
 ### Backend:
 Stores and managed the objects
+### Server Backend:
+Syncs data between clients
 
 Syncs with the server and integrations
 # Logistics:
