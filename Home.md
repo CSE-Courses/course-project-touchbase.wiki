@@ -1,6 +1,6 @@
 Welcome to the TouchBase wiki!
 
-Everything in one page for now...
+[UI Ideas](https://github.com/UB-CSE/course-project-touchbase/wiki/UI-Ideas)
 
 # Planning:
 
