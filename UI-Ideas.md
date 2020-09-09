@@ -2,12 +2,16 @@
 
 ### TouchBase Logo button
 
+_Lana's idea_
+
 Upper left corner
 
 Creates popout allowing user to switch "workspaces" (i.e. personal, business, etc)
 > Possibly have different theme color for each workspace to help with mental compartmentalization?
 
 ### Settings button
+
+_Lana's idea_
 
 Upper right corner
 
