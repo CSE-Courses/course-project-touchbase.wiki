@@ -34,7 +34,7 @@ User can:
 - Drag and drop to rearrange (given a certain "moving" mode?)
 - Open and hopefully even edit from within boxes
 
-### Tertiary view
+### Trifold view
 
 _Lana's idea_
 
