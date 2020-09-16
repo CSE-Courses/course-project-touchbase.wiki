@@ -17,6 +17,7 @@ Within a collection or pseudo-collection, you can view the contents in various w
 * File tiles
 * Large cards
 * Calendar
+* Activity feed
 
 ## Dashboards
 There is a special type of navigation view called a "dashboard". You can create as many dashboards as you want (or none), stored within a given collection. A dashboard is shared in the collection just like any other resource. The idea of a dashboard is that you can create a custom "splash page" laid out however you want. For example:
