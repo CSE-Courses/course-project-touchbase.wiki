@@ -6,7 +6,7 @@ Full stack [TypeScript,](https://www.typescriptlang.org/) monorepo managed by [l
 
 [Vuetify](https://vuetifyjs.com/en/) - Vue Material Design framework (provides Vue components and stylings that comply with Material Design)
 
-[vue-poperty-decorator](https://github.com/kaorun343/vue-property-decorator) (a superset of [vue-class-component](https://github.com/vuejs/vue-class-component) - Better TypeScript bindings for VueJS component definition, including the ability to define a component through classes and decorators
+[vue-poperty-decorator](https://github.com/kaorun343/vue-property-decorator) (a superset of [vue-class-component](https://github.com/vuejs/vue-class-component)) - Better TypeScript bindings for VueJS component definition, including the ability to define a component through classes and decorators
 
 ## Backend:
 [Express](https://expressjs.com/) - Core web application framework (listens for HTTP requests and specific URIs, returns an appropriate response)
