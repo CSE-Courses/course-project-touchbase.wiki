@@ -14,7 +14,7 @@ TouchBase is all about your _resources_. A resource could be something created i
         personal2/
         work/
     ```
-    you could create an additional pseudo-collection "personal-public" which contains all resources in personal1 and personal2 tagged with "public". There should probably be a visual identifier that it is a pseudo-collection (similar to shared collections)
+    you could create an additional pseudo-collection `user/personal-public` which contains all resources in personal1 and personal2 tagged with "public". There should probably be a visual identifier that it is a pseudo-collection (similar to shared collections)
 
 # Navigation Views
 Within a collection or pseudo-collection, you can view the contents in various ways, such as:
