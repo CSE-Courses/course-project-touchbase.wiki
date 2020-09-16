@@ -26,3 +26,6 @@ There is a special type of navigation view called a "dashboard". You can create 
 * A splitscreen view of multiple resources, such as a grid of DnD sheets
 
 It's possible this could be provided by our builtin "notes" tool. However, the key thing here is that all dashboards within a given collection will be promoted in the UI to the same location as other navigation views
+
+# Resources
+TouchBase is all about your _resources_. A resource could be something created in TouchBase - such as a note, a file, or an event - or something that exists outside of TouchBase. Anything outside of TouchBase can at the very least be included in a TouchBase repo as a simple hyperlink. However, the idea is that TouchBase will have _plugins_ for many types of external resources. For example, a Google doc, or GitHub issue, or a forum post. Plugins would provide closer integration with TouchBase, which might include notifications/activity feed integration, previews, editing, and sharing. 
