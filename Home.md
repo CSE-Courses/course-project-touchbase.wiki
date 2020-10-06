@@ -1,5 +1,7 @@
 Welcome to the TouchBase wiki!
 
-[UI Ideas](https://github.com/UB-CSE/course-project-touchbase/wiki/UI-Ideas)
+[[Architecture]]
 
-[Planning](https://github.com/UB-CSE/course-project-touchbase/wiki/Planning)
+[[High Level Organization]]
+
+[[UI Ideas]]
